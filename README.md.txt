@@ -1,5 +1,8 @@
-# Half Adder using Verilog
+# Half Adder Verilog Project
 
-Design and Testbench for Half Adder.
+This repository contains Verilog code for a Half Adder circuit.
+Files:
+- half_adder.v
+- half_adder_tb.v
 
-Tool Used: Vivado
+Simulation and testing done using [tool name].
